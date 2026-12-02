@@ -5,7 +5,8 @@ using System.Text;
 namespace GangOfFourDesignPatterns.Behavioral_Patterns;
 
 /// <summary>
-/// The State Design Pattern is a behavioral design pattern that allows an object to alter its behavior when its internal state changes
+/// The State Design Pattern is a behavioral design pattern that allows an object to alter its behavior 
+/// when its internal state changes
 /// </summary>
 
 public interface IContextState { void Handle(ContextState context); }
